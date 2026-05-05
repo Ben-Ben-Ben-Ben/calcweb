@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator</title>
+    <link href="styles.css" , rel="stylesheet">
+
+    <!-- google fonts has an embed option!-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="background">
+    <h1 class="font"> Simple Calculator</h1>
+
+    <div class="outerdesign">
+        <input id="Display" readonly value="0">
+
+        <!-- state number buttons -->
+        <div class="largecontainer">
+            <button class="statebutton" onclick="OnEqualsClick()"> = </button>
+            <button class="statebutton" onclick="OnClearClick()"> C </button>
+            <button class="operationbutton" onclick="OnModeClick('+')"> + </button>
+            <button class="operationbutton" onclick="OnModeClick('-')"> - </button>
+        </div>
+
+        <!-- calc number buttons -->
+        <div class="largecontainer centeral">
+            <div>
+                <button class="numberedbutton" onclick="OnNumberClick('1')"> 1 </button>
+                <button class="numberedbutton" onclick="OnNumberClick('2')"> 2 </button>
+                <button class="numberedbutton" onclick="OnNumberClick('3')"> 3 </button>
+            </div>
+            <div>
+                <button class="numberedbutton" onclick="OnNumberClick('4')"> 4 </button>
+                <button class="numberedbutton" onclick="OnNumberClick('5')"> 5 </button>
+                <button class="numberedbutton" onclick="OnNumberClick('6')"> 6 </button>
+            </div>
+            <div>
+                <button class="numberedbutton" onclick="OnNumberClick('7')"> 7 </button>
+                <button class="numberedbutton" onclick="OnNumberClick('8')"> 8 </button>
+                <button class="numberedbutton" onclick="OnNumberClick('9')"> 9 </button>
+            </div>
+            <div>
+                <button class="numberedbutton" onclick="OnNumberClick('0')"> 0 </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="handler.js"></script>
+</body>
+
+</html>
